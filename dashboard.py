@@ -1,7 +1,7 @@
 import streamlit as st
 
 st.set_page_config(page_title="Simple Dashboard", layout="wide")
-st.title("📊 Simple Dashboard")
+st.title("📊 Nate's First Dashboard")
 
 # Sidebar
 st.sidebar.header("Dashboard Controls")
